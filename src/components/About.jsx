@@ -1,11 +1,14 @@
+import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
+import { MdEmail } from "react-icons/md";
 import "./About.css";
 
 const links = [
-  { label: "GitHub", href: "https://github.com/Houzsaad" },
-  { label: "LinkedIn", href: "https://linkedin.com/in/huzaifa-sa-ad-7814a1377" },
-  { label: "Email", href: "mailto:houzsaad@gmail.com" },
-  { label: "X", href: "https://x.com/Houzsaad" },
-  { label: "Instagram", href: "https://instagram.com/dev_houzsaad" },
+  { label: "GitHub", href: "https://github.com/Houzsaad", Icon: FaGithub },
+  { label: "LinkedIn", href: "https://linkedin.com/in/huzaifa-sa-ad-7814a1377", Icon: FaLinkedin },
+  { label: "Email", href: "mailto:houzsaad@gmail.com", Icon: MdEmail },
+  { label: "X", href: "https://x.com/Houzsaad", Icon: FaXTwitter },
+  { label: "Instagram", href: "https://instagram.com/dev_houzsaad", Icon: FaInstagram },
 ];
 
 function About() {
@@ -20,9 +23,10 @@ function About() {
         </p>
 
         <div className="about-links">
-          {links.map((l) => (
-            <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer">
-              {l.label}
+          {links.map(({ label, href, Icon }) => (
+            <a key={label} href={href} target="_blank" rel="noopener noreferrer">
+              <Icon size={20} />
+              <span>{label}</span>
             </a>
           ))}
         </div>
