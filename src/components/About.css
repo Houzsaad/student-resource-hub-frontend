@@ -1,0 +1,45 @@
+.about-page {
+  display: flex;
+  justify-content: center;
+  padding: 24px 16px 96px; 
+}
+
+.about-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 24px;
+  border: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+  border-radius: 12px;
+}
+
+.about-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 4px 0 12px;
+}
+
+.about-bio {
+  line-height: 1.6;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+.about-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.about-links a {
+  display: block;
+  padding: 12px 16px;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  border-radius: 8px;
+}
+
+.about-links a:hover {
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
