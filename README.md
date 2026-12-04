@@ -104,6 +104,9 @@ src/
 ### Profile
 <p align="center"><img src="profile.png" width="250"/></p>
 
+### About Developer
+<p align="center"><img src="about-dev.png" width="250"/></p>
+
 ### Upload Resource
 <p align="center"><img src="upload.png" width="250"/></p>
 
