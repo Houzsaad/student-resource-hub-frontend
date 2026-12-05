@@ -93,15 +93,15 @@ function Profile() {
               {profile.department || "Not set"}
             </span>
           </div>
-        </div>
+        {/* </div> */}
 
-        <div className="profile-info">
+        {/* <div className="profile-info">
           <div className="profile-info-item">
             <span className="profile-info-label">Level</span>
             <span className="profile-info-value">
               {profile.level || "Not set"}
             </span>
-          </div>
+          </div> */}
 
           <div className="profile-info-item">
             <span className="profile-info-label">Date Joined</span>
@@ -160,7 +160,7 @@ function Profile() {
         )}
       </div>
 
-    </div>
+    // </div>
   );
 }
 
