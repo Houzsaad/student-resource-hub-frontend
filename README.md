@@ -2,9 +2,8 @@
 
 A full-stack web application where students and lecturers can upload, browse, search, and download academic resources. Installable as a Progressive Web App.
 
-**Live Demo:** https://srh-frontend.vercel.app  
+**Live Demo:** https://student-resource-hub-frontend.vercel.app
 **Backend API:** https://student-resource-hub-qx57.onrender.com  
-**Hire me:** https://fiverr.com/s/Q78QpXP
 
 ---
 
@@ -148,7 +147,7 @@ Django REST Framework API: [student-resource-hub](https://github.com/Houzsaad/st
 ## Author
 Huzaifa Sa'ad
 
-Self-taught fullstack developer: Django + React
+Self-taught backend developer: Django + React
 
 📧 houzsaad@gmail.com  
 🐙 github.com/Houzsaad  
