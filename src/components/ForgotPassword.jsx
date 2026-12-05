@@ -25,7 +25,7 @@ function ForgotPassword() {
       const data = await requestPasswordReset(email.trim());
       setSuccess(data.message || "If that email exists, a reset link has been sent.");
     } catch (err) {
-      setError("Something went wrong. Please try again.");
+      setError(err.message || "Something went wrong. Please try again.");
     } finally {
       setLoading(false);
     }
