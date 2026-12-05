@@ -4,7 +4,6 @@ import authHearders from "./api";
 
 import ResourceCard from "./components/ResourceCard";
 import LoginForm from "./components/LoginForm";
-import LikeButton from "./components/LikeButton";
 import Navbar from "./components/Navbar";
 import Layout from "./components/Layout";
 import ResourceList from "./components/ResourceList";
