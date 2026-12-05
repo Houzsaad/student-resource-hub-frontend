@@ -438,7 +438,9 @@ export async function requestPasswordReset(email) {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ email }),
   });
-  return res.json();
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || "Something went wrong.");
+  return data;
 }
 
 export async function confirmPasswordReset(data) {

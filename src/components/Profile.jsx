@@ -31,7 +31,6 @@ function Profile() {
           getProfile(),
           getMyResources(),
         ]);
-        console.log("PROFILE DATA:", profileData);
         setProfile(profileData);
         setResources(resourcesData.results || resourcesData);
       } catch (err) {
@@ -45,16 +44,18 @@ function Profile() {
     loadProfile();
   }, [isLoggedIn, navigate]);
 
-      if (loading) return (
-      <div className="resource-list-page">
-          <div className="resource-grid">
-          {[1, 2, 3, 4, 5, 6].map(i => (
-              <ShimmerCard key={i} />
-          ))}
-          </div>
+  if (loading) return (
+    <div className="resource-list-page">
+      <div className="resource-grid">
+        {[1, 2, 3, 4, 5, 6].map(i => (
+          <ShimmerCard key={i} />
+        ))}
       </div>
-      ); 
-      
+    </div>
+  );
+
+  if (error || !profile) return <p>Error: {error || "Could not load profile"}</p>;
+
   const initial = profile.full_name?.charAt(0).toUpperCase() || "U";
 
   const joined = new Date(profile.date_joined).toLocaleDateString("en-GB", {
@@ -76,7 +77,6 @@ function Profile() {
 
         <div className="profile-divider" />
 
-        
         <div className="profile-info">
           <div className="profile-info-item">
             <span className="profile-info-label">Faculty</span>
@@ -86,7 +86,6 @@ function Profile() {
           </div>
         </div>
 
-        
         <div className="profile-info">
           <div className="profile-info-item">
             <span className="profile-info-label">Department</span>
@@ -94,15 +93,15 @@ function Profile() {
               {profile.department || "Not set"}
             </span>
           </div>
-        </div>
+        {/* </div> */}
 
-        <div className="profile-info">
+        {/* <div className="profile-info">
           <div className="profile-info-item">
             <span className="profile-info-label">Level</span>
             <span className="profile-info-value">
               {profile.level || "Not set"}
             </span>
-          </div>
+          </div> */}
 
           <div className="profile-info-item">
             <span className="profile-info-label">Date Joined</span>
@@ -127,9 +126,15 @@ function Profile() {
           </div>
         </div>
 
+        <div className="profile-links">
         <Link to="/change-password" className="change-password-link">
           Change Password
         </Link>
+
+        <Link to="/about" className="change-password-link">
+        About the developer
+        </Link>
+        </div>
 
       </div>
 

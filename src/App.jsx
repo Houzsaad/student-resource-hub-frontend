@@ -4,7 +4,6 @@ import authHearders from "./api";
 
 import ResourceCard from "./components/ResourceCard";
 import LoginForm from "./components/LoginForm";
-import LikeButton from "./components/LikeButton";
 import Navbar from "./components/Navbar";
 import Layout from "./components/Layout";
 import ResourceList from "./components/ResourceList";
@@ -28,6 +27,8 @@ import { changePassword, requestPasswordReset, confirmPasswordReset } from "./ap
 
 import ForgotPassword from "./components/ForgotPassword";
 import ResetPassword from "./components/ResetPassword";
+
+import About from "./components/About";
 
 function App(){
 
@@ -62,6 +63,8 @@ function App(){
 
                     <Route path="/forgot-password" element={<ForgotPassword />} />
                     <Route path="/reset-password/:uid/:token" element={<ResetPassword />} />
+
+                    <Route path="/about" element={<About />} />
 
                 </Routes>
         </Layout>

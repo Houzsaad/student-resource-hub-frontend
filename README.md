@@ -24,6 +24,7 @@ A full-stack web application where students and lecturers can upload, browse, se
 - Auth-aware navigation: guests see different links from logged-in users
 - Protected routes: upload, comment, rate, and download require authentication
 - Profile page showing name, role, faculty, department, level, and join date
+- About the Developer: page with GitHub, LinkedIn, email, X and Instagram links
 - Persistent top + bottom navigation (Home, Search, Upload, Profile)
 - Full dark / light / system theme support
 - Installable PWA with offline-ready app shell and auto-updating service worker
@@ -37,7 +38,7 @@ A full-stack web application where students and lecturers can upload, browse, se
 - React Router v6
 - Context API for global auth and theme state
 - `vite-plugin-pwa` for the manifest and service worker
-- `lucide-react` icons
+- `lucide-react` and `react-icons` for icons
 - Plain CSS with CSS variables for theming
 - Deployed on Vercel
 
@@ -81,6 +82,7 @@ src/
     ├── UploadForm.jsx
     ├── EditResource.jsx
     ├── Profile.jsx
+    ├── About.jsx
     ├── Comments.jsx
     ├── Rating.jsx
     ├── PendingSubmissions.jsx
@@ -100,6 +102,9 @@ src/
 
 ### Profile
 <p align="center"><img src="profile.png" width="250"/></p>
+
+### About Developer
+<p align="center"><img src="about-dev.png" width="250"/></p>
 
 ### Upload Resource
 <p align="center"><img src="upload.png" width="250"/></p>
