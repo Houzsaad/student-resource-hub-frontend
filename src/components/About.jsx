@@ -18,7 +18,7 @@ function About() {
         <h2>About the Developer</h2>
         <p className="about-name">Huzaifa Sa'ad</p>
         <p className="about-bio">
-          I built Student Resource Hub to give students one organized place to
+          Hey👋, I built Student Resource Hub to give students one organized place to
           find past questions and study materials. Feedback and ideas are welcome.
         </p>
 
