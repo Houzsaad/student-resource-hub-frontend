@@ -15,7 +15,7 @@ function About() {
   return (
     <div className="about-page">
       <div className="about-card">
-        <h2>About the Developer</h2>
+        <h2>About Developer</h2>
         <p className="about-name">Huzaifa Sa'ad</p>
         <p className="about-bio">
           Hey👋, I built Student Resource Hub to give students one organized place to
